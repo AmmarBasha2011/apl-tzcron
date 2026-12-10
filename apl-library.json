@@ -3,7 +3,7 @@
  "package": "tzcron",
  "version": "1.0.0",
  "title": "مكتبة tzcron للغة APL",
- "description": "مكتبة tzcron للغة APL. كلمات عربية للغة APL تلف حزمة tzcron.",
+ "description": "تحليل تعبيرات كرون بمناطق زمنية بأسماء عربية: الجدولة والمواعيد.",
  "entry": "tzcron_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
