@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tzcron للغة APL
 
 مكتبة tzcron للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tzcron`.
